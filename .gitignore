@@ -1,0 +1,8 @@
+# Word documents and temp files stay local (report is submitted on Canvas)
+*.docx
+~$*
+results.json
+.vscode/
+.idea/
+.venv/
+__pycache__/
